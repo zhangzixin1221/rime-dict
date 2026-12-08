@@ -1,9 +1,9 @@
 # 每日热词（GitHub Actions 自动生成，勿手改）
 # 来源：新华网 / 人民网 / 中国新闻网 / 光明网 / 中国政府网 要闻
-# 只收 ≥2 家官媒同一天报道的事件词；保留最近 30 天，最多 1200 条；更新日期 2026-12-07
+# 只收 ≥2 家官媒同一天报道的事件词；保留最近 30 天，最多 1200 条；更新日期 2026-12-08
 ---
 name: hot
-version: "2026-12-07"
+version: "2026-12-08"
 sort: by_weight
 use_preset_vocabulary: false
 columns:
@@ -11,21 +11,30 @@ columns:
   - code
   - weight
 ...
+重要讲话	zhong yao jiang hua	8482000
 基础教育	ji chu jiao yu	12438
 文艺工作者	wen yi gong zuo zhe	2574
 文艺事业	wen yi shi ye	7500000
-马来西亚	ma lai xi ya	30096
+社会主义	she hui zhu yi	39996
+党外人士	dang wai ren shi	7482000
+内蒙古自治区	nei meng gu zi zhi qu	2520
 人工智能	ren gong zhi neng	181188
 因地制宜	yin di zhi yi	8496
+国家标准	guo jia biao zhun	15084
 世锦赛	shi jin sai	24012
 何立峰	he li feng	6497000
 中国医学科学院	zhong guo yi xue ke xue yuan	2250
 美如画	mei ru hua	6488000
 旧金山	jiu jin shan	20358
 印度尼西亚	yin du ni xi ya	7524
+马来西亚	ma lai xi ya	30096
+上海市委	shang hai shi wei	6485000
 阿努廷	a nu ting	6482000
+中共中央政治局	zhong gong zhong yang zheng zhi ju	6482000
 新加坡	xin jia po	107820
 澳大利亚	ao da li ya	92862
+文物展	wen wu zhan	6476000
+中国空军	zhong guo kong jun	6476000
 中东部	zhong dong bu	6476000
 亚太经合组织	ya tai jing he zu zhi	6470000
 亚太地区	ya tai di qu	6336
@@ -36,14 +45,19 @@ columns:
 巴基斯坦	ba ji si tan	18018
 通信网	tong xin wang	6416000
 墨香传	mo xiang chuan	6404000
+青少年	qing shao nian	53064
 国际刑警组织	guo ji xing jing zu zhi	6389000
 中国队	zhong guo dui	69012
 国际乒联	guo ji ping lian	6362000
 世界杯	shi jie bei	129042
 梁晓声	liang xiao sheng	6347000
-青少年	qing shao nian	53064
+智能化	zhi neng hua	29916
+陈弘达	chen hong da	6323000
+中国科学院	zhong guo ke xue yuan	18306
 海南岛	hai nan dao	6308000
 洋浦港	yang pu gang	6296000
 斯里兰卡	si li lan ka	11196
+大运河	da yun he	6254000
 李在明	li zai ming	6245000
+斯诺克	si nuo ke	11430
 俄罗斯	e luo si	240732
