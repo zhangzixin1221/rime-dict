@@ -46,6 +46,13 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # 只提交生成器产物。根目录（rime_ice.dict.yaml、schema、custom_phrase 等）
+          # 不应被每日任务改动，若有改动直接失败，避免静默丢弃或误提交。
+          if [ -n "$(git status --porcelain -- . ':!cn_dicts' ':!data')" ]; then
+            echo "[ERROR] 生成器改动了 cn_dicts/data 以外的文件："
+            git status --porcelain -- . ':!cn_dicts' ':!data'
+            exit 1
+          fi
           git add cn_dicts data
           if git diff --cached --quiet; then
             echo "今天没有新词，跳过提交"

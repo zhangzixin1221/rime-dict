@@ -19,7 +19,7 @@ columns:
 三航	san hang	4999910
 三里屯	san li tun	4999895
 三门峡	san men xia	4999880
-上海	shang hai	4999865
+上海	shang hai	329886
 上饶	shang rao	4999850
 东方明珠	dong fang ming zhu	4999835
 东莞	dong guan	4999820
@@ -73,7 +73,7 @@ columns:
 凤凰古城	feng huang gu cheng	4999100
 刘公岛	liu gong dao	4999085
 包头	bao tou	4999070
-北京	bei jing	4999055
+北京	bei jing	563274
 北戴河	bei dai he	4999040
 北海	bei hai	4999025
 北海公园	bei hai gong yuan	4999010
@@ -160,7 +160,7 @@ columns:
 太湖	tai hu	4997795
 太白山	tai bai shan	4997780
 姑苏区	gu su qu	4997765
-威海	wei hai	4997750
+威海	wei hai	92448
 娄底	lou di	4997735
 婺源	wu yuan	23202
 孝感	xiao gan	4997705
@@ -175,7 +175,7 @@ columns:
 宏村	hong cun	4997570
 定西	ding xi	4997555
 宜宾	yi bin	4997540
-宜昌	yi chang	4997525
+宜昌	yi chang	330048
 宜春	yi chun	4997510
 宝鸡	bao ji	4997495
 宣城	xuan cheng	57744
@@ -200,7 +200,7 @@ columns:
 巴彦淖尔	ba yan nao er	4997195
 布达拉宫	bu da la gong	3960
 常州	chang zhou	4997165
-常德	chang de	4997150
+常德	chang de	103734
 平凉	ping liang	4997135
 平江路	ping jiang lu	4997120
 平遥古城	ping yao gu cheng	4997105
@@ -230,7 +230,7 @@ columns:
 悬空寺	xuan kong si	4996745
 惠州	hui zhou	4996730
 慕田峪	mu tian yu	4996715
-成都	cheng du	4996700
+成都	cheng du	457812
 扬州	yang zhou	4996685
 承德	cheng de	4996670
 承德避暑山庄	cheng de bi shu shan zhuang	4996655
@@ -267,7 +267,7 @@ columns:
 曾厝垵	zeng cuo an	4996190
 月牙泉	yue ya quan	4996175
 朔州	shuo zhou	4996160
-朝阳	zhao yang	4996145
+朝阳	zhao yang	101538
 木渎	mu du	4996130
 未央区	wei yang qu	4996115
 本溪	ben xi	4996100

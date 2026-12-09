@@ -37,13 +37,13 @@ import_tables:
   # - cn_dicts/41448  # 大字表（按需启用）（启用时和 8105 同时启用并放在 8105 下面）
   - cn_dicts/base     # 基础词库
   - cn_dicts/ext      # 扩展词库
-  - cn_dicts/tencent  # 腾讯词向量。2026-09-23 起按用户要求试用挂载。
+  - cn_dicts/tencent  # 腾讯词向量，默认挂载（2026-09-23 起）。
   #   第 45 轮评测（checks/run-human-typing-eval.sh、run-correction-eval.sh）：
   #     长句全对 75%→83%、九宫格长句 50%→75%、43 句日常用语 37→38；
   #     短语错 1 个字母首选 85%→82.5%、σ10 误触纠正 90.8%→88.2%；
   #     编译表 28→58 MB，部署 4.5→8.8 s。
-  #   这 98 万条的权重都是默认值 100，没有真实词频。改回不挂载时，
-  #   同时调回 RimeDataDeployer 的 bundledDataRevision 与 LibrimeEngine 的 deploymentRevision。
+  #   这 98 万条的权重都是默认值 100，没有真实词频。
+  #   如需精简（约 1/3 体积），注释掉上面这一行即可，README「已知限制」一节有说明。
   - cn_dicts/others   # 一些杂项
 
   # 建议把扩展词库放到下面，有重复词条时，最上面的权重生效

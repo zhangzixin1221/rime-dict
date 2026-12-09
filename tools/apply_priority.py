@@ -34,7 +34,7 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 DICT_DIR = os.path.join(ROOT, "cn_dicts")
 BASE_NAMES = {"8105", "base", "ext"}
-NO_CAP = {"term_life"}
+NO_CAP = set()  # term_life 原先豁免；现在同码有常用 base 词时也要让位（常用词优先）
 IGNORE = {"others"}
 # 地名人名：白霜语料已给出 ≥ PROP_EXEMPT 权重的，尊重它自己的词频
 PROPER = {
@@ -44,6 +44,8 @@ PROPER = {
 PROP_EXEMPT = 5000
 QUANTILE = 0.90
 CAP_RATIO = 0.90
+# 同码里 base 词权重 ≥ 此值即视为“常用词”，分层词不得压过它
+COMMON_MIN = 100000
 
 
 def read_rows(path):
@@ -92,12 +94,16 @@ def load_base():
 
 def cap_for(word, code, wt, p90, best, word_wt, name):
     """返回该词条应被压到的权重；不需要压就返回 None。"""
-    if name in PROPER and word_wt.get(word, 0) >= PROP_EXEMPT:
-        return None
     b = best.get(code)
     if not b:
         return None
-    bwt, _ = b
+    bwt, bword = b
+    # 常用词优先：同码有一个常用 base 词（权重 ≥ COMMON_MIN），分层词不得压过它。
+    # 白霜专名豁免只用于“没有更常用的同码词”的情况，避免专名挤掉常用词。
+    if bword != word and bwt >= COMMON_MIN and wt > bwt:
+        return max(1, int(bwt * CAP_RATIO))
+    if name in PROPER and word_wt.get(word, 0) >= PROP_EXEMPT:
+        return None
     if bwt < p90.get(len(code.split()), 0):
         return None
     cap = max(1, int(bwt * CAP_RATIO))
