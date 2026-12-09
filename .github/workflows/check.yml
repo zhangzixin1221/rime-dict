@@ -21,3 +21,5 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python tools/check_dicts.py
+      - name: 词条质量审计
+        run: python tools/audit_dict_quality.py
