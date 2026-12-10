@@ -16,3 +16,6 @@ data/wanxiang/
 # 白霜原始词库与细胞词库（可重新下载，不入库）
 data/frost/raw/
 data/cells/raw/
+
+# 质量审计生成的复核清单（每次运行重算，不入库）
+data/entity_review.tsv

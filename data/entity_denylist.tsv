@@ -1,0 +1,25 @@
+# 本轮按复核规则删除的实体条目，用于回溯；勿当黑名单复用。
+# 文件	词条	原因
+term_place_wanxiang.dict.yaml	你们县	疑问/指示填充片段
+term_place_wanxiang.dict.yaml	其他县	疑问/指示填充片段
+term_place_wanxiang.dict.yaml	林县的	以「的」结尾的短语片段
+term_place_wanxiang.dict.yaml	很多县	疑问/指示填充片段
+term_place_wanxiang.dict.yaml	两个县	疑问/指示填充片段
+term_place_wanxiang.dict.yaml	每个社区	疑问/指示填充片段
+term_place_wanxiang.dict.yaml	各区市	疑问/指示填充片段
+term_place_wanxiang.dict.yaml	各大公园	疑问/指示填充片段
+term_place_wanxiang.dict.yaml	叶县的	以「的」结尾的短语片段
+term_place_wanxiang.dict.yaml	三个镇	疑问/指示填充片段
+term_place_wanxiang.dict.yaml	每个县	疑问/指示填充片段
+term_place_wanxiang.dict.yaml	四个县	疑问/指示填充片段
+term_place_wanxiang.dict.yaml	到泾县	动作/介词短语片段
+term_place_wanxiang.dict.yaml	咱们县	疑问/指示填充片段
+term_place_wanxiang.dict.yaml	三个县	疑问/指示填充片段
+term_place_wanxiang.dict.yaml	五个县	疑问/指示填充片段
+term_place_wanxiang.dict.yaml	其他区县	疑问/指示填充片段
+term_place_wanxiang.dict.yaml	我们绛县	疑问/指示填充片段
+term_name_wanxiang.dict.yaml	耶和华啊	以语气助词结尾的片段
+term_name_wanxiang.dict.yaml	毛主席啊	以语气助词结尾的片段
+term_name_wanxiang.dict.yaml	胡歌吧	以语气助词结尾的片段
+term_name_wanxiang.dict.yaml	白胡子吗	以语气助词结尾的片段
+term_name_wanxiang.dict.yaml	安吉拉啊	以语气助词结尾的片段
