@@ -60,5 +60,25 @@ class AuditDictQualityTests(unittest.TestCase):
             self.assertIn("你们县", report_text)
 
 
+    def test_denylist_regression_is_error(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            source = os.path.join(tmp, "entities.dict.yaml")
+            denylist = os.path.join(tmp, "denylist.tsv")
+            with open(source, "w", encoding="utf-8") as f:
+                f.write("---\nname: entities\n...\n林县的\tlin xian de\t100\n")
+            with open(denylist, "w", encoding="utf-8") as f:
+                f.write("# test\n# 文件\t词条\t原因\n")
+                f.write("entities.dict.yaml\t林县的\t以「的」结尾\n")
+            errors, banned = audit.audit_denylist((source,), denylist)
+            self.assertEqual(banned, 1)
+            self.assertEqual(len(errors), 1)
+            self.assertIn("已清理片段重新出现", errors[0])
+
+    def test_denylist_absent_is_not_error(self):
+        errors, banned = audit.audit_denylist((), os.path.join("no_such_dir", "denylist.tsv"))
+        self.assertEqual(errors, [])
+        self.assertEqual(banned, 0)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -21,6 +21,7 @@ ENTITY_DICTS = (
     "cn_dicts/term_name_wanxiang.dict.yaml",
 )
 ENTITY_REVIEW = os.path.join(ROOT, "data", "entity_review.tsv")
+DENYLIST = os.path.join(ROOT, "data", "entity_denylist.tsv")
 
 ROW_RE = re.compile(r"^([^\t]+)\t([^\t]+)\t(-?\d+)\s*$")
 CJK_RE = re.compile(r"^[\u3400-\u9fff\u3400-\u4dbf\U00020000-\U0003134f]+$")
@@ -157,6 +158,29 @@ def audit_entities(dict_paths=ENTITY_DICTS, review_path=ENTITY_REVIEW):
     return errors, len(review)
 
 
+def audit_denylist(dict_paths=ENTITY_DICTS, denylist=DENYLIST):
+    """已清理的片段不得重新出现在实体词库，防止重新导入时回归。"""
+    if not os.path.isfile(denylist):
+        return [], 0
+    banned = set()
+    with open(denylist, encoding="utf-8") as f:
+        for line in f:
+            if not line.strip() or line.startswith("#"):
+                continue
+            parts = line.rstrip("\n").split("\t")
+            if len(parts) == 3:
+                banned.add(parts[1])
+    errors = []
+    for rel in dict_paths:
+        path = os.path.join(ROOT, rel)
+        if not os.path.isfile(path):
+            continue
+        for lineno, word, _code, _weight in data_rows(path):
+            if word in banned:
+                errors.append(f"{rel}:{lineno}: 已清理片段重新出现 {word!r}")
+    return errors, len(banned)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--hot-only", action="store_true", help="只检查热词状态与生成词典一致性")
@@ -171,6 +195,9 @@ def main():
         entity_errors, review_count = audit_entities()
         errors.extend(entity_errors)
         print(f"实体词库检查：错误 {len(entity_errors)} 个；人工复核候选 {review_count} 条")
+        deny_errors, banned_count = audit_denylist()
+        errors.extend(deny_errors)
+        print(f"已清理片段回归检查：禁用 {banned_count} 条，重现 {len(deny_errors)} 个")
         print(f"复核报告：{os.path.relpath(ENTITY_REVIEW, ROOT)}")
     for error in errors[:100]:
         print("[ERR]", error, file=sys.stderr)

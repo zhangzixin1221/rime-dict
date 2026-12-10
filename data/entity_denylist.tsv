@@ -1,4 +1,4 @@
-# 本轮按复核规则删除的实体条目，用于回溯；勿当黑名单复用。
+# 历次按复核规则删除的实体条目，用于回溯；勿当黑名单复用。
 # 文件	词条	原因
 term_place_wanxiang.dict.yaml	你们县	疑问/指示填充片段
 term_place_wanxiang.dict.yaml	其他县	疑问/指示填充片段
@@ -23,3 +23,6 @@ term_name_wanxiang.dict.yaml	毛主席啊	以语气助词结尾的片段
 term_name_wanxiang.dict.yaml	胡歌吧	以语气助词结尾的片段
 term_name_wanxiang.dict.yaml	白胡子吗	以语气助词结尾的片段
 term_name_wanxiang.dict.yaml	安吉拉啊	以语气助词结尾的片段
+term_place_wanxiang.dict.yaml	韩国国	逐条确认的错误词条
+term_place_wanxiang.dict.yaml	不是正庄	逐条确认的错误词条
+term_place_wanxiang.dict.yaml	该县县	逐条确认的错误词条

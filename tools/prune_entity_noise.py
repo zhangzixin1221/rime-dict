@@ -40,6 +40,8 @@ PLACE_FILLERS = (
     "两个", "三个", "四个", "五个", "各区", "各大",
 )
 NAME_TAIL_PARTICLES = ("吗", "吧", "呢", "啊", "呀", "哦", "嘛")
+# 逐条确认过、无法用规则表达的错误词条（重跑不会自动产生）。
+JUNK_EXPLICIT = {"韩国国", "该县县", "不是正庄"}
 ROW_RE = re.compile(r"^([^\t]+)\t")
 CJK_RE = re.compile(r"^[\u3400-\u9fff]+$")
 
@@ -57,6 +59,8 @@ def data_start(path, lines):
 
 
 def place_reason(word, wordset):
+    if word in JUNK_EXPLICIT:
+        return "逐条确认的错误词条"
     if word.startswith(PREFIX_KEEP):
         return None
     if len(word) >= 3 and word[0] in ACTION_PREFIX and CJK_RE.match(word):
@@ -73,6 +77,8 @@ def place_reason(word, wordset):
 
 
 def name_reason(word, wordset):
+    if word in JUNK_EXPLICIT:
+        return "逐条确认的错误词条"
     if word.endswith(NAME_TAIL_PARTICLES):
         return "以语气助词结尾的片段"
     return None
@@ -127,12 +133,30 @@ def main():
     if args.dry_run:
         return 0
 
+    rows, seen = [], set()
+    if os.path.exists(DENYLIST):
+        with open(DENYLIST, encoding="utf-8") as f:
+            for line in f:
+                if not line.strip() or line.startswith("#"):
+                    continue
+                parts = line.rstrip("\n").split("\t")
+                if len(parts) == 3 and parts[1] not in seen:
+                    seen.add(parts[1])
+                    rows.append(tuple(parts))
+    added = 0
+    for row in total:
+        if row[1] not in seen:
+            seen.add(row[1])
+            rows.append(row)
+            added += 1
+
     with open(DENYLIST, "w", encoding="utf-8", newline="\n") as f:
-        f.write("# 本轮按复核规则删除的实体条目，用于回溯；勿当黑名单复用。\n")
+        f.write("# 历次按复核规则删除的实体条目，用于回溯；勿当黑名单复用。\n")
         f.write("# 文件\t词条\t原因\n")
-        for row in total:
+        for row in rows:
             f.write("\t".join(row) + "\n")
-    print("记录：%s" % os.path.relpath(DENYLIST, ROOT))
+    print("记录：%s（本次新增 %d 条，累计 %d 条）"
+          % (os.path.relpath(DENYLIST, ROOT), added, len(rows)))
     return 0
 
 
