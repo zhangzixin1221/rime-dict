@@ -1,9 +1,9 @@
 # 每日热词（GitHub Actions 自动生成，勿手改）
 # 来源：新华网 / 人民网 / 中国新闻网 / 光明网 / 中国政府网 要闻
-# 只收 ≥2 家官媒同一天报道的事件词；保留最近 30 天，最多 1200 条；更新日期 2026-12-10
+# 只收 ≥2 家官媒同一天报道的事件词；保留最近 30 天，最多 1200 条；更新日期 2026-12-11
 ---
 name: hot
-version: "2026-12-10"
+version: "2026-12-11"
 sort: by_weight
 use_preset_vocabulary: false
 columns:
@@ -11,23 +11,28 @@ columns:
   - code
   - weight
 ...
+重要讲话	zhong yao jiang hua	8500000
+十国集团	shi guo ji tuan	8500000
 基础教育	ji chu jiao yu	12438
-重要讲话	zhong yao jiang hua	7500000
 文艺工作者	wen yi gong zuo zhe	2574
 文艺事业	wen yi shi ye	7500000
+五中全会	wu zhong quan hui	7497000
+内蒙古	nei meng gu	19350
 社会主义	she hui zhu yi	39996
 党外人士	dang wai ren shi	7482000
 通信网	tong xin wang	7476000
 内蒙古自治区	nei meng gu zi zhi qu	2520
 人工智能	ren gong zhi neng	181188
 因地制宜	yin di zhi yi	8496
+持之以恒	chi zhi yi heng	18306
 公安机关	gong an ji guan	25740
 国家标准	guo jia biao zhun	15084
 世锦赛	shi jin sai	24012
+开班式	kai ban shi	6497000
 何立峰	he li feng	6497000
 中国医学科学院	zhong guo yi xue ke xue yuan	2250
+外交部	wai jiao bu	10476
 呼伦贝尔	hu lun bei er	4500
-内蒙古	nei meng gu	19350
 内韦斯	nei wei si	6491000
 佛得角	fu de jiao	6491000
 中国文联	zhong guo wen lian	6491000
@@ -46,10 +51,10 @@ columns:
 中国空军	zhong guo kong jun	6476000
 中东部	zhong dong bu	6476000
 亚太经合组织	ya tai jing he zu zhi	6470000
-外交部	wai jiao bu	10476
 亚太地区	ya tai di qu	6336
 联合国	lian he guo	33804
 特朗普	te lang pu	50130
+国家统计局	guo jia tong ji ju	7146
 黑龙江	hei long jiang	27072
 沈伯洋	shen bo yang	6455000
 中共中央	zhong gong zhong yang	3456
@@ -57,6 +62,7 @@ columns:
 巴基斯坦	ba ji si tan	18018
 中俄蒙	zhong e meng	6431000
 墨香传	mo xiang chuan	6404000
+兰州大学	lan zhou da xue	16596
 青少年	qing shao nian	53064
 联合国教科文组织	lian he guo jiao ke wen zu zhi	3600
 国际刑警组织	guo ji xing jing zu zhi	6389000
@@ -72,6 +78,7 @@ columns:
 加拿大	jia na da	116352
 中国科学院	zhong guo ke xue yuan	18306
 贵州省	gui zhou sheng	6320000
+卡塔尔	ka ta er	11520
 俄罗斯	e luo si	240732
 海南岛	hai nan dao	6308000
 长三角	zhang san jiao	6299000
@@ -82,4 +89,5 @@ columns:
 大运河	da yun he	6254000
 孙中山	sun zhong shan	17244
 李在明	li zai ming	6245000
+塞纳河畔	sai na he pan	6242000
 斯诺克	si nuo ke	11430
