@@ -12,24 +12,24 @@ columns:
   - weight
 ...
 重要讲话	zhong yao jiang hua	8500000
+特朗普	te lang pu	50130
 十国集团	shi guo ji tuan	8500000
 科斯塔	ke si ta	6696
 冈比亚	gang bi ya	8497000
-英国首相	ying guo shou xiang	8491000
-伯纳姆	bo na mu	8491000
+五中全会	wu zhong quan hui	8497000
 抗震救灾	kang zhen jiu zai	8485000
 基础教育	ji chu jiao yu	12438
-人工智能	ren gong zhi neng	181188
 迈阿密	mai a mi	8712
 文艺工作者	wen yi gong zuo zhe	2574
 文艺事业	wen yi shi ye	7500000
-五中全会	wu zhong quan hui	7497000
 社会主义	she hui zhu yi	39996
 党外人士	dang wai ren shi	7482000
+哈尔滨	ha er bin	32814
 通信网	tong xin wang	7476000
 内蒙古自治区	nei meng gu zi zhi qu	2520
 政治责任	zheng zhi ze ren	7467000
 持之以恒	chi zhi yi heng	18306
+人工智能	ren gong zhi neng	181188
 因地制宜	yin di zhi yi	8496
 公安机关	gong an ji guan	25740
 国家标准	guo jia biao zhun	15084
@@ -47,8 +47,11 @@ columns:
 中国医学科学院	zhong guo yi xue ke xue yuan	2250
 呼伦贝尔	hu lun bei er	4500
 内蒙古	nei meng gu	19350
+英国首相	ying guo shou xiang	6491000
+新华社	xin hua she	9738
 内韦斯	nei wei si	6491000
 佛得角	fu de jiao	6491000
+伯纳姆	bo na mu	6491000
 中国文联	zhong guo wen lian	6491000
 中国作协	zhong guo zuo xie	6491000
 美如画	mei ru hua	6488000
@@ -56,7 +59,6 @@ columns:
 印度尼西亚	yin du ni xi ya	7524
 默沙东公司	mo sha dong gong si	6485000
 马来西亚	ma lai xi ya	30096
-新华社	xin hua she	9738
 上海市委	shang hai shi wei	6485000
 阿努廷	a nu ting	6482000
 会宁县	hui ning xian	6482000
@@ -64,17 +66,17 @@ columns:
 新加坡	xin jia po	107820
 商务部	shang wu bu	10332
 澳大利亚	ao da li ya	92862
+清华大学	qing hua da xue	49698
 文物展	wen wu zhan	6476000
 国家统计局	guo jia tong ji ju	7146
-哈尔滨	ha er bin	32814
 中国空军	zhong guo kong jun	6476000
 中东部	zhong dong bu	6476000
 塞尔维亚	sai er wei ya	29142
+加拿大	jia na da	116352
 亚太经合组织	ya tai jing he zu zhi	6470000
 高水平	gao shui ping	23724
 亚太地区	ya tai di qu	6336
 联合国	lian he guo	33804
-特朗普	te lang pu	50130
 广大干部	guang da gan bu	6458000
 中国式	zhong guo shi	13284
 黑龙江	hei long jiang	27072
@@ -92,6 +94,7 @@ columns:
 墨香传	mo xiang chuan	6404000
 双江口	shuang jiang kou	6401000
 司法部	si fa bu	6398000
+双子座	shuang zi zuo	6398000
 秦皇岛	qin huang dao	6570
 北戴河	bei dai he	6395000
 中国队	zhong guo dui	69012
@@ -109,10 +112,10 @@ columns:
 智能化	zhi neng hua	29916
 麻醉剂	ma zui ji	6329000
 陈弘达	chen hong da	6323000
-加拿大	jia na da	116352
 中国科学院	zhong guo ke xue yuan	18306
 贵州省	gui zhou sheng	6320000
 卡塔尔	ka ta er	11520
+华南理工大学	hua nan li gong da xue	5022
 俄罗斯	e luo si	240732
 海南岛	hai nan dao	6308000
 长三角	zhang san jiao	6299000
