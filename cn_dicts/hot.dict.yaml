@@ -1,9 +1,9 @@
 # 每日热词（GitHub Actions 自动生成，勿手改）
 # 来源：新华网 / 人民网 / 中国新闻网 / 光明网 / 中国政府网 要闻
-# 只收 ≥2 家官媒同一天报道的事件词；保留最近 30 天，最多 1200 条；更新日期 2026-12-20
+# 只收 ≥2 家官媒同一天报道的事件词；保留最近 30 天，最多 1200 条；更新日期 2026-12-21
 ---
 name: hot
-version: "2026-12-20"
+version: "2026-12-21"
 sort: by_weight
 use_preset_vocabulary: false
 columns:
@@ -16,25 +16,24 @@ columns:
 科斯塔	ke si ta	6696
 冈比亚	gang bi ya	8497000
 五中全会	wu zhong quan hui	8497000
-自贸港	zi mao gang	8494000
 人工智能	ren gong zhi neng	181188
 基础教育	ji chu jiao yu	12438
 文艺工作者	wen yi gong zuo zhe	2574
 文艺事业	wen yi shi ye	7500000
-十国集团	shi guo ji tuan	7500000
 塞尔维亚	sai er wei ya	29142
+世界舞台	shi jie wu tai	7491000
 社会主义	she hui zhu yi	39996
 宋庆龄基金会	song qing ling ji jin hui	7488000
 高水平	gao shui ping	23724
 抗震救灾	kang zhen jiu zai	7485000
 党外人士	dang wai ren shi	7482000
-通信网	tong xin wang	7476000
 内蒙古自治区	nei meng gu zi zhi qu	2520
 政治责任	zheng zhi ze ren	7467000
 持之以恒	chi zhi yi heng	18306
 联合国	lian he guo	33804
 中国式	zhong guo shi	13284
 因地制宜	yin di zhi yi	8496
+青少年	qing shao nian	53064
 公安机关	gong an ji guan	25740
 国家标准	guo jia biao zhun	15084
 世锦赛	shi jin sai	24012
@@ -45,6 +44,7 @@ columns:
 特朗普	te lang pu	50130
 德国总理	de guo zong li	6500000
 外交部	wai jiao bu	10476
+十国集团	shi guo ji tuan	6500000
 中华民族	zhong hua min zu	25830
 欧盟委员会	ou meng wei yuan hui	6497000
 欧洲理事会	ou zhou li shi hui	6497000
@@ -52,6 +52,7 @@ columns:
 南京大屠杀	nan jing da tu sha	6066
 何立峰	he li feng	6497000
 中国医学科学院	zhong guo yi xue ke xue yuan	2250
+自贸港	zi mao gang	6494000
 呼伦贝尔	hu lun bei er	4500
 内蒙古	nei meng gu	19350
 英国首相	ying guo shou xiang	6491000
@@ -73,11 +74,13 @@ columns:
 清华大学	qing hua da xue	49698
 会宁县	hui ning xian	6482000
 中共中央政治局	zhong gong zhong yang zheng zhi ju	6482000
+肯尼亚	ken ni ya	7236
 新加坡	xin jia po	107820
 巴基斯坦	ba ji si tan	18018
 商务部	shang wu bu	10332
 加拿大	jia na da	116352
 黑龙江	hei long jiang	27072
+通信网	tong xin wang	6476000
 王沪宁	wang hu ning	6476000
 澳大利亚	ao da li ya	92862
 文物展	wen wu zhan	6476000
@@ -86,6 +89,7 @@ columns:
 中国空军	zhong guo kong jun	6476000
 中东部	zhong dong bu	6476000
 亚太经合组织	ya tai jing he zu zhi	6470000
+太平洋	tai ping yang	41022
 人民日报社	ren min ri bao she	6464000
 亚太地区	ya tai di qu	6336
 新一轮	xin yi lun	23292
@@ -102,9 +106,9 @@ columns:
 厄尔尼诺	e er ni nuo	6437000
 民航局	min hang ju	6431000
 中俄蒙	zhong e meng	6431000
-青少年	qing shao nian	53064
 新兴产业	xin xing chan ye	5238
 奥地利	ao di li	59616
+国家图书馆	guo jia tu shu guan	3312
 城北区	cheng bei qu	6407000
 墨香传	mo xiang chuan	6404000
 双江口	shuang jiang kou	6401000
