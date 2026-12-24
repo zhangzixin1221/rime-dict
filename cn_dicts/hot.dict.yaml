@@ -1,9 +1,9 @@
 # 每日热词（GitHub Actions 自动生成，勿手改）
 # 来源：新华网 / 人民网 / 中国新闻网 / 光明网 / 中国政府网 要闻
-# 只收 ≥2 家官媒同一天报道的事件词；保留最近 30 天，最多 1200 条；更新日期 2026-12-23
+# 只收 ≥2 家官媒同一天报道的事件词；保留最近 30 天，最多 1200 条；更新日期 2026-12-24
 ---
 name: hot
-version: "2026-12-23"
+version: "2026-12-24"
 sort: by_weight
 use_preset_vocabulary: false
 columns:
@@ -19,7 +19,6 @@ columns:
 重大项目	zhong da xiang mu	8482000
 基础教育	ji chu jiao yu	12438
 重要讲话	zhong yao jiang hua	7500000
-迈阿密	mai a mi	8712
 特朗普	te lang pu	50130
 文艺工作者	wen yi gong zuo zhe	2574
 文艺事业	wen yi shi ye	7500000
@@ -30,16 +29,17 @@ columns:
 宋庆龄基金会	song qing ling ji jin hui	7488000
 抗震救灾	kang zhen jiu zai	7485000
 党外人士	dang wai ren shi	7482000
-通信网	tong xin wang	7476000
 内蒙古自治区	nei meng gu zi zhi qu	2520
 政治责任	zheng zhi ze ren	7467000
 持之以恒	chi zhi yi heng	18306
 因地制宜	yin di zhi yi	8496
+粮食安全	liang shi an quan	3492
 生生不息	sheng sheng bu xi	9144
 青少年	qing shao nian	53064
 公安机关	gong an ji guan	25740
 国家标准	guo jia biao zhun	15084
 世锦赛	shi jin sai	24012
+迈阿密	mai a mi	8712
 谌贻琴	chen yi qin	6500000
 诗丽吉	shi li ji	6500000
 王太后	wang tai hou	6500000
@@ -54,6 +54,7 @@ columns:
 南京大屠杀	nan jing da tu sha	6066
 何立峰	he li feng	6497000
 中国医学科学院	zhong guo yi xue ke xue yuan	2250
+湄公河	mei gong he	6494000
 成果展	cheng guo zhan	6494000
 岑浩辉	cen hao hui	6494000
 呼伦贝尔	hu lun bei er	4500
@@ -85,12 +86,14 @@ columns:
 商务部	shang wu bu	10332
 加拿大	jia na da	116352
 黑龙江	hei long jiang	27072
+通信网	tong xin wang	6476000
 澳大利亚	ao da li ya	92862
 文物展	wen wu zhan	6476000
 国家统计局	guo jia tong ji ju	7146
 全国政协	quan guo zheng xie	6476000
 中国空军	zhong guo kong jun	6476000
 中东部	zhong dong bu	6476000
+台湾岛	tai wan dao	6470000
 亚太经合组织	ya tai jing he zu zhi	6470000
 太平洋	tai ping yang	41022
 人民日报社	ren min ri bao she	6464000
@@ -130,6 +133,7 @@ columns:
 国际刑警组织	guo ji xing jing zu zhi	6389000
 深圳大学	shen zhen da xue	11142
 陈文清	chen wen qing	6383000
+北京化工大学	bei jing hua gong da xue	3600
 国际乒联	guo ji ping lian	6362000
 光催化	guang cui hua	6362000
 世界杯	shi jie bei	129042
@@ -162,6 +166,8 @@ columns:
 李在明	li zai ming	6245000
 国家队	guo jia dui	86202
 中国足协	zhong guo zu xie	8172
+吉林市	ji lin shi	6221000
+公开赛	gong kai sai	6218000
 文旅体商	wen lv ti shang	6215000
 斯诺克	si nuo ke	11430
 文旅康养	wen lv kang yang	6203000
