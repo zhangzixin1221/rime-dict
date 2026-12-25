@@ -1,9 +1,9 @@
 # 每日热词（GitHub Actions 自动生成，勿手改）
 # 来源：新华网 / 人民网 / 中国新闻网 / 光明网 / 中国政府网 要闻
-# 只收 ≥2 家官媒同一天报道的事件词；保留最近 30 天，最多 1200 条；更新日期 2026-12-24
+# 只收 ≥2 家官媒同一天报道的事件词；保留最近 30 天，最多 1200 条；更新日期 2026-12-25
 ---
 name: hot
-version: "2026-12-24"
+version: "2026-12-25"
 sort: by_weight
 use_preset_vocabulary: false
 columns:
@@ -29,6 +29,7 @@ columns:
 宋庆龄基金会	song qing ling ji jin hui	7488000
 抗震救灾	kang zhen jiu zai	7485000
 党外人士	dang wai ren shi	7482000
+新加坡	xin jia po	107820
 内蒙古自治区	nei meng gu zi zhi qu	2520
 政治责任	zheng zhi ze ren	7467000
 持之以恒	chi zhi yi heng	18306
@@ -69,11 +70,13 @@ columns:
 中国作协	zhong guo zuo xie	6491000
 菲律宾	fei lv bin	33174
 美如画	mei ru hua	6488000
+李干杰	li gan jie	6488000
 旧金山	jiu jin shan	20358
 印度尼西亚	yin du ni xi ya	7524
 默沙东公司	mo sha dong gong si	6485000
 高水平	gao shui ping	23724
 马来西亚	ma lai xi ya	30096
+真善美	zhen shan mei	7578
 哈尔滨	ha er bin	32814
 上海市委	shang hai shi wei	6485000
 阿努廷	a nu ting	6482000
@@ -81,7 +84,6 @@ columns:
 会宁县	hui ning xian	6482000
 肯尼亚	ken ni ya	7236
 王沪宁	wang hu ning	6479000
-新加坡	xin jia po	107820
 巴基斯坦	ba ji si tan	18018
 商务部	shang wu bu	10332
 加拿大	jia na da	116352
@@ -94,6 +96,7 @@ columns:
 中国空军	zhong guo kong jun	6476000
 中东部	zhong dong bu	6476000
 台湾岛	tai wan dao	6470000
+卡塔尔	ka ta er	11520
 亚太经合组织	ya tai jing he zu zhi	6470000
 太平洋	tai ping yang	41022
 人民日报社	ren min ri bao she	6464000
@@ -106,6 +109,7 @@ columns:
 中国式	zhong guo shi	13284
 沈伯洋	shen bo yang	6455000
 国家机关	guo jia ji guan	5742
+全国人大常委会	quan guo ren da chang wei hui	2196
 中共中央	zhong gong zhong yang	3456
 新进展	xin jin zhan	6449000
 共同富裕	gong tong fu yu	7758
@@ -140,6 +144,7 @@ columns:
 狮子山	shi zi shan	6347000
 梁晓声	liang xiao sheng	6347000
 幸存者	xing cun zhe	24642
+己二酸	ji er suan	6347000
 洪少平	hong shao ping	6335000
 智能化	zhi neng hua	29916
 麻醉剂	ma zui ji	6329000
@@ -147,7 +152,7 @@ columns:
 中国科学院	zhong guo ke xue yuan	18306
 贵州省	gui zhou sheng	6320000
 湖南省	hu nan sheng	9270
-卡塔尔	ka ta er	11520
+暨南大学	ji nan da xue	12672
 华南理工大学	hua nan li gong da xue	5022
 俄罗斯	e luo si	240732
 朝鲜劳动党	chao xian lao dong dang	6311000
