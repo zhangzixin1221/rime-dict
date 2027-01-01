@@ -1,9 +1,9 @@
 # 每日热词（GitHub Actions 自动生成，勿手改）
 # 来源：新华网 / 人民网 / 中国新闻网 / 光明网 / 中国政府网 要闻
-# 只收 ≥2 家官媒同一天报道的事件词；保留最近 30 天，最多 1200 条；更新日期 2026-12-31
+# 只收 ≥2 家官媒同一天报道的事件词；保留最近 30 天，最多 1200 条；更新日期 2027-01-01
 ---
 name: hot
-version: "2026-12-31"
+version: "2027-01-01"
 sort: by_weight
 use_preset_vocabulary: false
 columns:
@@ -11,18 +11,20 @@ columns:
   - code
   - weight
 ...
-人工智能	ren gong zhi neng	181188
-重要讲话	zhong yao jiang hua	8500000
+新年贺词	xin nian he ci	9500000
 圆满结束	yuan man jie shu	8500000
 科斯塔	ke si ta	6696
 冈比亚	gang bi ya	8497000
-五中全会	wu zhong quan hui	8497000
+全国政协	quan guo zheng xie	8494000
+人工智能	ren gong zhi neng	181188
 重大项目	zhong da xiang mu	8482000
 基础教育	ji chu jiao yu	12438
-特朗普	te lang pu	50130
+全国人大常委会	quan guo ren da chang wei hui	2196
+重要讲话	zhong yao jiang hua	7500000
 文艺工作者	wen yi gong zuo zhe	2574
 文艺事业	wen yi shi ye	7500000
 卡拉斯	ka la si	7500000
+五中全会	wu zhong quan hui	7497000
 城市更新	cheng shi geng xin	7494000
 先进个人	xian jin ge ren	7491000
 中国航天	zhong guo hang tian	10962
@@ -34,12 +36,11 @@ columns:
 抗震救灾	kang zhen jiu zai	7485000
 出版发行	chu ban fa xing	7482000
 党外人士	dang wai ren shi	7482000
-加拿大	jia na da	116352
 黑龙江	hei long jiang	27072
 洪玛奈	hong ma nai	7476000
+黄岩岛	huang yan dao	7473000
 自然保护区	zi ran bao hu qu	4014
 内蒙古自治区	nei meng gu zi zhi qu	2520
-全国人大常委会	quan guo ren da chang wei hui	2196
 政治责任	zheng zhi ze ren	7467000
 持之以恒	chi zhi yi heng	18306
 因地制宜	yin di zhi yi	8496
@@ -56,6 +57,7 @@ columns:
 谌贻琴	chen yi qin	6500000
 诗丽吉	shi li ji	6500000
 王太后	wang tai hou	6500000
+特朗普	te lang pu	50130
 德国总理	de guo zong li	6500000
 外交部	wai jiao bu	10476
 十国集团	shi guo ji tuan	6500000
@@ -107,31 +109,31 @@ columns:
 新加坡	xin jia po	107820
 巴基斯坦	ba ji si tan	18018
 商务部	shang wu bu	10332
+加拿大	jia na da	116352
 保卫战	bao wei zhan	6479000
 通信网	tong xin wang	6476000
 澳大利亚	ao da li ya	92862
 文物展	wen wu zhan	6476000
 国家统计局	guo jia tong ji ju	7146
 哈萨克斯坦	ha sa ke si tan	11124
-全国政协	quan guo zheng xie	6476000
 中国空军	zhong guo kong jun	6476000
 中东部	zhong dong bu	6476000
-黄岩岛	huang yan dao	6473000
 国资委	guo zi wei	6426
 台湾岛	tai wan dao	6470000
 卡塔尔	ka ta er	11520
 亚太经合组织	ya tai jing he zu zhi	6470000
 太平洋	tai ping yang	41022
+广大干部	guang da gan bu	6464000
 人民日报社	ren min ri bao she	6464000
 亚太地区	ya tai di qu	6336
 中国人民银行	zhong guo ren min yin hang	15282
 联合国	lian he guo	33804
 新一轮	xin yi lun	23292
 俄国防部	e guo fang bu	6461000
+人民日报	ren min ri bao	23742
 丁薛祥	ding xue xiang	6461000
 金正恩	jin zheng en	6458000
 武契奇	wu qi qi	6458000
-广大干部	guang da gan bu	6458000
 中国式	zhong guo shi	13284
 沈伯洋	shen bo yang	6455000
 国家机关	guo jia ji guan	5742
@@ -151,6 +153,8 @@ columns:
 新兴产业	xin xing chan ye	5238
 奥地利	ao di li	59616
 国家图书馆	guo jia tu shu guan	3312
+国防部	guo fang bu	6410000
+中国队	zhong guo dui	69012
 城北区	cheng bei qu	6407000
 墨香传	mo xiang chuan	6404000
 双江口	shuang jiang kou	6401000
@@ -158,7 +162,6 @@ columns:
 双子座	shuang zi zuo	6398000
 秦皇岛	qin huang dao	6570
 北戴河	bei dai he	6395000
-中国队	zhong guo dui	69012
 外交学	wai jiao xue	6392000
 兰州大学	lan zhou da xue	16596
 阿拉善	a la shan	6389000
@@ -166,10 +169,13 @@ columns:
 国际刑警组织	guo ji xing jing zu zhi	6389000
 羊肉汤	yang rou tang	6386000
 深圳大学	shen zhen da xue	11142
+文昌鱼	wen chang yu	6374000
 北京化工大学	bei jing hua gong da xue	3600
 国际乒联	guo ji ping lian	6362000
 光催化	guang cui hua	6362000
 世界杯	shi jie bei	129042
+广西壮族自治区	guang xi zhuang zu zi zhi qu	1368
+普鲁士	pu lu shi	51966
 狮子山	shi zi shan	6347000
 梁晓声	liang xiao sheng	6347000
 幸存者	xing cun zhe	24642
