@@ -1,9 +1,9 @@
 # 每日热词（GitHub Actions 自动生成，勿手改）
 # 来源：新华网 / 人民网 / 中国新闻网 / 光明网 / 中国政府网 要闻
-# 只收 ≥2 家官媒同一天报道的事件词；保留最近 30 天，最多 1200 条；更新日期 2027-01-01
+# 只收 ≥2 家官媒同一天报道的事件词；保留最近 30 天，最多 1200 条；更新日期 2027-01-02
 ---
 name: hot
-version: "2027-01-01"
+version: "2027-01-02"
 sort: by_weight
 use_preset_vocabulary: false
 columns:
@@ -15,17 +15,18 @@ columns:
 圆满结束	yuan man jie shu	8500000
 科斯塔	ke si ta	6696
 冈比亚	gang bi ya	8497000
-全国政协	quan guo zheng xie	8494000
-人工智能	ren gong zhi neng	181188
+升旗仪式	sheng qi yi shi	8494000
 重大项目	zhong da xiang mu	8482000
 基础教育	ji chu jiao yu	12438
-全国人大常委会	quan guo ren da chang wei hui	2196
 重要讲话	zhong yao jiang hua	7500000
+特朗普	te lang pu	50130
 文艺工作者	wen yi gong zuo zhe	2574
 文艺事业	wen yi shi ye	7500000
 卡拉斯	ka la si	7500000
 五中全会	wu zhong quan hui	7497000
 城市更新	cheng shi geng xin	7494000
+人工智能	ren gong zhi neng	181188
+中华人民共和国	zhong hua ren min gong he guo	56034
 先进个人	xian jin ge ren	7491000
 中国航天	zhong guo hang tian	10962
 世界舞台	shi jie wu tai	7491000
@@ -48,7 +49,6 @@ columns:
 守望相助	shou wang xiang zhu	7446000
 生生不息	sheng sheng bu xi	9144
 合作伙伴	he zuo huo ban	38736
-青少年	qing shao nian	53064
 文化遗产	wen hua yi chan	4914
 公安机关	gong an ji guan	25740
 国家标准	guo jia biao zhun	15084
@@ -57,7 +57,6 @@ columns:
 谌贻琴	chen yi qin	6500000
 诗丽吉	shi li ji	6500000
 王太后	wang tai hou	6500000
-特朗普	te lang pu	50130
 德国总理	de guo zong li	6500000
 外交部	wai jiao bu	10476
 十国集团	shi guo ji tuan	6500000
@@ -78,11 +77,13 @@ columns:
 岑浩辉	cen hao hui	6494000
 呼伦贝尔	hu lun bei er	4500
 内蒙古	nei meng gu	19350
-中华人民共和国	zhong hua ren min gong he guo	56034
+全国政协	quan guo zheng xie	6494000
+党中央	dang zhong yang	6494000
 英国首相	ying guo shou xiang	6491000
 新华社	xin hua she	9738
 塞尔维亚	sai er wei ya	29142
 哈尔滨	ha er bin	32814
+刘国中	liu guo zhong	6491000
 内韦斯	nei wei si	6491000
 佛得角	fu de jiao	6491000
 伯纳姆	bo na mu	6491000
@@ -121,6 +122,7 @@ columns:
 国资委	guo zi wei	6426
 台湾岛	tai wan dao	6470000
 卡塔尔	ka ta er	11520
+全国人大常委会	quan guo ren da chang wei hui	2196
 亚太经合组织	ya tai jing he zu zhi	6470000
 太平洋	tai ping yang	41022
 广大干部	guang da gan bu	6464000
@@ -137,19 +139,23 @@ columns:
 中国式	zhong guo shi	13284
 沈伯洋	shen bo yang	6455000
 国家机关	guo jia ji guan	5742
+吉林长春	ji lin chang chun	6455000
 中国社科院	zhong guo she ke yuan	2214
 中共中央	zhong gong zhong yang	3456
 共同富裕	gong tong fu yu	7758
 新进展	xin jin zhan	6449000
+迎新年	ying xin nian	6443000
 日本政府	ri ben zheng fu	15624
 新格局	xin ge ju	6440000
 幼儿园	you er yuan	70650
 华中师范大学	hua zhong shi fan da xue	5022
+德黑兰	de hei lan	6437000
 厄尔尼诺	e er ni nuo	6437000
 墨西哥	mo xi ge	50832
 双年展	shuang nian zhan	6434000
 民航局	min hang ju	6431000
 中俄蒙	zhong e meng	6431000
+青少年	qing shao nian	53064
 新兴产业	xin xing chan ye	5238
 奥地利	ao di li	59616
 国家图书馆	guo jia tu shu guan	3312
@@ -192,7 +198,6 @@ columns:
 华南理工大学	hua nan li gong da xue	5022
 俄罗斯	e luo si	240732
 朝鲜劳动党	chao xian lao dong dang	6311000
-迎新年	ying xin nian	6308000
 海南岛	hai nan dao	6308000
 西班牙	xi ban ya	133596
 长三角	zhang san jiao	6299000

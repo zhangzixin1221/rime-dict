@@ -9,29 +9,29 @@
 中共中央	zhong gong zhong yang	2026-12-09	2026-12-09	15	gov,people
 中共中央政治局	zhong gong zhong yang zheng zhi ju	2026-12-08	2026-12-27	0	gmw,gov
 中医药	zhong yi yao	2026-12-09	2026-12-28	58	chinanews,xinhua
-中华人民共和国	zhong hua ren min gong he guo	2026-12-31	2027-01-01	2	gov,xinhua
+中华人民共和国	zhong hua ren min gong he guo	2026-12-31	2027-01-02	2	gov,people,xinhua
 中华民族	zhong hua min zu	2026-12-18	2026-12-20	0	chinanews,xinhua
 中国人民银行	zhong guo ren min yin hang	2026-12-26	2026-12-26	12	gmw,people
 中国作协	zhong guo zuo xie	2026-12-09	2026-12-11	3	gov,people
 中国医学科学院	zhong guo yi xue ke xue yuan	2026-12-05	2026-12-05	1	gov,people
-中国式	zhong guo shi	2026-12-14	2027-01-01	14	gov,people
+中国式	zhong guo shi	2026-12-14	2027-01-02	14	gov,people
 中国文联	zhong guo wen lian	2026-12-09	2026-12-11	3	gov,people
 中国社科院	zhong guo she ke yuan	2026-12-29	2026-12-29	15	gmw,people
 中国科学院	zhong guo ke xue yuan	2026-12-08	2026-12-08	59	chinanews,xinhua
 中国空军	zhong guo kong jun	2026-12-08	2026-12-09	8	chinanews,xinhua
 中国航天	zhong guo hang tian	2026-12-29	2026-12-29	3	gmw,people,xinhua
 中国足协	zhong guo zu xie	2026-12-16	2026-12-16	92	chinanews,people
-中国队	zhong guo dui	2026-12-05	2027-01-01	30	chinanews,people
-中央军委	zhong yang jun wei	2026-12-28	2027-01-01	3	gov,xinhua
+中国队	zhong guo dui	2026-12-05	2027-01-02	30	chinanews,people
+中央军委	zhong yang jun wei	2026-12-28	2027-01-02	3	gov,xinhua
 中纪委	zhong ji wei	2026-12-27	2026-12-27	1	chinanews,gov
 五中全会	wu zhong quan hui	2026-12-11	2027-01-01	1	gmw,gov,xinhua
 亚太地区	ya tai di qu	2026-12-05	2026-12-11	12	gov,people
 亚太经合组织	ya tai jing he zu zhi	2026-12-05	2026-12-11	10	gov,people
-人工智能	ren gong zhi neng	2026-12-05	2027-01-01	2	gmw,gov,people,xinhua
+人工智能	ren gong zhi neng	2026-12-05	2027-01-02	2	gmw,gov,xinhua
 人民日报	ren min ri bao	2027-01-01	2027-01-01	13	gov,people
 人民日报社	ren min ri bao she	2026-12-19	2026-12-19	12	gov,people
 会宁县	hui ning xian	2026-12-14	2026-12-23	6	gov,xinhua
-伯纳姆	bo na mu	2026-12-16	2027-01-01	3	gov,people
+伯纳姆	bo na mu	2026-12-16	2027-01-02	3	gov,people
 何立峰	he li feng	2026-12-06	2026-12-22	1	gov,people
 佛得角	fu de jiao	2026-12-10	2026-12-10	3	gmw,gov
 俄国防部	e guo fang bu	2026-12-31	2026-12-31	13	chinanews,people
@@ -40,9 +40,10 @@
 先进个人	xian jin ge ren	2026-12-28	2026-12-28	3	chinanews,gmw,xinhua
 光催化	guang cui hua	2026-12-23	2026-12-23	46	gmw,people
 克罗地亚	ke luo di ya	2026-12-30	2026-12-30	70	gov,people
+党中央	dang zhong yang	2027-01-02	2027-01-02	2	gmw,gov
 党外人士	dang wai ren shi	2026-12-08	2026-12-08	6	chinanews,gmw,gov
-全国人大常委会	quan guo ren da chang wei hui	2026-12-25	2027-01-01	10	gmw,gov,people,xinhua
-全国政协	quan guo zheng xie	2026-12-19	2027-01-01	2	chinanews,gmw,gov,people
+全国人大常委会	quan guo ren da chang wei hui	2026-12-25	2027-01-02	10	gov,xinhua
+全国政协	quan guo zheng xie	2026-12-19	2027-01-02	2	chinanews,gov
 公安机关	gong an ji guan	2026-12-09	2026-12-09	43	gmw,people,xinhua
 公开赛	gong kai sai	2026-12-24	2026-12-24	94	chinanews,people
 兰州大学	lan zhou da xue	2026-12-11	2026-12-13	36	gmw,people
@@ -53,10 +54,12 @@
 冈比亚	gang bi ya	2026-12-14	2026-12-14	1	chinanews,gmw,gov,people
 出版发行	chu ban fa xing	2026-12-30	2026-12-30	6	gmw,gov,people
 列车运行	lie che yun xing	2026-12-29	2026-12-30	0	chinanews,xinhua
+刘国中	liu guo zhong	2027-01-02	2027-01-02	3	gov,people
 加拿大	jia na da	2026-12-09	2027-01-01	7	gov,people
 北京化工大学	bei jing hua gong da xue	2026-12-24	2026-12-24	43	gmw,people
 北戴河	bei dai he	2026-12-13	2026-12-13	35	gmw,people
-十国集团	shi guo ji tuan	2026-12-11	2027-01-01	0	gov,people
+十国集团	shi guo ji tuan	2026-12-11	2027-01-02	0	gov,people
+升旗仪式	sheng qi yi shi	2027-01-02	2027-01-02	2	chinanews,gmw,gov,xinhua
 华东师范大学	hua dong shi fan da xue	2026-12-22	2026-12-22	71	gmw,people
 华中师范大学	hua zhong shi fan da xue	2026-12-14	2026-12-14	20	gmw,people
 华南理工大学	hua nan li gong da xue	2026-12-16	2026-12-16	62	gmw,people
@@ -72,6 +75,7 @@
 司法部	si fa bu	2026-12-16	2026-12-16	34	people,xinhua
 合作伙伴	he zuo huo ban	2026-12-30	2026-12-30	23	gmw,gov,people
 吉林市	ji lin shi	2026-12-24	2026-12-24	93	chinanews,people
+吉林长春	ji lin chang chun	2027-01-02	2027-01-02	15	gmw,people
 呼伦贝尔	hu lun bei er	2026-12-09	2026-12-09	2	people,xinhua
 哈尔滨	ha er bin	2026-12-14	2026-12-27	3	chinanews,gmw
 哈萨克斯坦	ha sa ke si tan	2026-12-27	2026-12-27	8	chinanews,gov
@@ -91,7 +95,7 @@
 城北区	cheng bei qu	2026-12-14	2026-12-14	31	gmw,people
 城市更新	cheng shi geng xin	2026-12-30	2026-12-30	2	gmw,people,xinhua
 基础教育	ji chu jiao yu	2026-12-05	2026-12-05	9	chinanews,gmw,gov,people
-塞尔维亚	sai er wei ya	2026-12-14	2027-01-01	3	gov,people
+塞尔维亚	sai er wei ya	2026-12-14	2027-01-02	3	gov,people
 塞纳河畔	sai na he pan	2026-12-11	2026-12-12	81	gmw,people
 墨西哥	mo xi ge	2026-12-29	2026-12-29	22	chinanews,people
 墨香传	mo xiang chuan	2026-12-06	2026-12-06	32	gmw,people
@@ -104,15 +108,16 @@
 孙中山	sun zhong shan	2026-12-09	2026-12-09	84	chinanews,gov
 守望相助	shou wang xiang zhu	2026-12-26	2026-12-26	18	chinanews,gmw,people
 宋庆龄基金会	song qing ling ji jin hui	2026-12-18	2026-12-18	4	chinanews,people,xinhua
-岑浩辉	cen hao hui	2026-12-22	2027-01-01	2	chinanews,gov
+岑浩辉	cen hao hui	2026-12-22	2027-01-02	2	chinanews,gov
 己二酸	ji er suan	2026-12-25	2026-12-25	51	chinanews,people
 巴基斯坦	ba ji si tan	2026-12-06	2026-12-19	7	chinanews,gov
 幸存者	xing cun zhe	2026-12-14	2026-12-14	51	chinanews,people
 幼儿园	you er yuan	2026-12-22	2026-12-22	20	chinanews,people
-广大干部	guang da gan bu	2026-12-14	2027-01-01	12	gov,people
-广西壮族自治区	guang xi zhuang zu zi zhi qu	2027-01-01	2027-01-01	47	chinanews,xinhua
+广大干部	guang da gan bu	2026-12-14	2027-01-02	12	gov,people
+广西壮族自治区	guang xi zhuang zu zi zhi qu	2027-01-01	2027-01-02	47	chinanews,xinhua
 开班式	kai ban shi	2026-12-11	2026-12-12	1	gov,people
 德国总理	de guo zong li	2026-12-14	2026-12-16	0	gov,people
+德黑兰	de hei lan	2027-01-02	2027-01-02	21	chinanews,people
 成果展	cheng guo zhan	2026-12-23	2026-12-23	2	chinanews,people
 抗震救灾	kang zhen jiu zai	2026-12-16	2026-12-19	5	gov,people,xinhua
 持之以恒	chi zhi yi heng	2026-12-11	2026-12-17	11	gmw,gov,people
@@ -131,8 +136,8 @@
 新兴产业	xin xing chan ye	2026-12-18	2026-12-18	24	gmw,people
 新加坡	xin jia po	2026-12-05	2026-12-27	7	gov,people
 新华社	xin hua she	2026-12-13	2026-12-31	3	gov,xinhua
-新年贺词	xin nian he ci	2027-01-01	2027-01-01	0	chinanews,gmw,gov,people,xinhua
-新格局	xin ge ju	2026-12-31	2027-01-01	20	gov,people
+新年贺词	xin nian he ci	2027-01-01	2027-01-02	0	chinanews,gmw,gov,people,xinhua
+新格局	xin ge ju	2026-12-31	2027-01-02	20	gov,people
 新进展	xin jin zhan	2026-12-13	2026-12-13	17	chinanews,people
 日本政府	ri ben zheng fu	2026-12-19	2026-12-19	20	gmw,people
 旧金山	jiu jin shan	2026-12-05	2026-12-05	4	gmw,people
@@ -159,7 +164,7 @@
 湖南省	hu nan sheng	2026-12-18	2026-12-18	61	chinanews,gmw
 澜沧江	lan cang jiang	2026-12-29	2026-12-29	2	gov,people
 澳大利亚	ao da li ya	2026-12-05	2026-12-11	8	gov,people
-特朗普	te lang pu	2026-12-05	2027-01-01	0	gov,people
+特朗普	te lang pu	2026-12-05	2027-01-02	0	chinanews,gov,people
 狮子山	shi zi shan	2026-12-14	2026-12-14	51	chinanews,xinhua
 王太后	wang tai hou	2026-12-14	2026-12-17	0	gov,people
 王沪宁	wang hu ning	2026-12-18	2026-12-23	7	chinanews,people
@@ -177,26 +182,26 @@
 肯尼亚	ken ni ya	2026-12-21	2026-12-29	7	gov,people
 自然保护区	zi ran bao hu qu	2026-12-31	2026-12-31	9	chinanews,gmw,gov
 自贸港	zi mao gang	2026-12-16	2026-12-29	2	chinanews,xinhua
-英国首相	ying guo shou xiang	2026-12-16	2027-01-01	3	gov,people
+英国首相	ying guo shou xiang	2026-12-16	2027-01-02	3	gov,people
 菲律宾	fei lv bin	2026-12-20	2026-12-20	4	chinanews,people
 西班牙	xi ban ya	2026-12-30	2026-12-30	65	chinanews,people
 诗丽吉	shi li ji	2026-12-14	2026-12-17	0	gov,people
 谌贻琴	chen yi qin	2026-12-14	2026-12-26	0	gov,people
 贵州省	gui zhou sheng	2026-12-09	2026-12-09	60	chinanews,xinhua
-迈阿密	mai a mi	2026-12-13	2027-01-01	0	gov,people
-迎新年	ying xin nian	2026-12-29	2026-12-29	64	gmw,people
+迈阿密	mai a mi	2026-12-13	2027-01-02	0	gov,people
+迎新年	ying xin nian	2026-12-29	2027-01-02	19	gmw,people
 通信网	tong xin wang	2026-12-05	2026-12-24	8	gmw,gov
 重大项目	zhong da xiang mu	2026-12-23	2026-12-23	6	chinanews,gmw,people,xinhua
-重要讲话	zhong yao jiang hua	2026-12-08	2027-01-01	0	chinanews,gmw,gov
+重要讲话	zhong yao jiang hua	2026-12-08	2027-01-02	0	chinanews,gov,people
 金正恩	jin zheng en	2026-12-19	2026-12-31	14	chinanews,gov
 长三角	zhang san jiao	2026-12-09	2026-12-09	67	gmw,people
 阿努廷	a nu ting	2026-12-05	2026-12-29	6	chinanews,gov
 阿拉善	a la shan	2026-12-30	2026-12-30	37	chinanews,gmw
 陈弘达	chen hong da	2026-12-08	2026-12-08	59	chinanews,xinhua
 陈文清	chen wen qing	2026-12-09	2026-12-31	4	gov,people
-青少年	qing shao nian	2026-12-05	2026-12-30	24	chinanews,gmw,gov
+青少年	qing shao nian	2026-12-05	2027-01-02	24	chinanews,people
 马来西亚	ma lai xi ya	2026-12-05	2026-12-27	5	gov,people
-高水平	gao shui ping	2026-12-16	2027-01-01	5	gov,people
+高水平	gao shui ping	2026-12-16	2027-01-02	5	gov,people
 麻醉剂	ma zui ji	2026-12-09	2026-12-09	57	gmw,xinhua
 黄岩岛	huang yan dao	2026-12-31	2027-01-01	9	chinanews,gmw,people
 黑龙江	hei long jiang	2026-12-05	2026-12-29	8	chinanews,gmw,people
